@@ -52,7 +52,7 @@ QR-CODE-COMPONENT/
 │
 ├── desing/
 │   ├── desktop-design.jpg
-│   ├── mobile-design.jpg
+│   └── mobile-design.jpg
 │
 ├── 
 ├── images/
