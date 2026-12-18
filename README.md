@@ -11,7 +11,7 @@ Um projeto de interface desenvolvido como parte de um desafio da plataforma **Fr
   <p><em>Visualização do projeto desenvolvido.</em></p>
 </div>
 
-> **Como adicionar a imagem:** salve uma captura de tela da aplicação na pasta `images` com o nome `preview.png`. Caso utilize outro nome ou caminho, atualize o atributo `src` acima.
+>
 
 ## 🚀 Sobre o Projeto
 
@@ -57,7 +57,10 @@ QR-CODE-COMPONENT/
 │
 ├── index.html
 │
-└── README.md
+├── README.md
+│
+└── style-guide.md
+
 ```
 
 ## ⚙️ Como Executar o Projeto
