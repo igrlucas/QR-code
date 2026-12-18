@@ -51,9 +51,9 @@ QR-CODE-COMPONENT/
 │   └── app.css
 │
 ├── desing/
-    ├── desktop-design.jpg
-    ├── mobile-design.jpg
-    
+│   ├── desktop-design.jpg
+│   ├── mobile-design.jpg
+│
 ├── 
 ├── images/
 │   ├── favicon-32x32.png
