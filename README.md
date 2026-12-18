@@ -50,6 +50,11 @@ QR-CODE-COMPONENT/
 ├── css/
 │   └── app.css
 │
+├── desing/
+    ├── desktop-design.jpg
+    ├── mobile-design.jpg
+    
+├── 
 ├── images/
 │   ├── favicon-32x32.png
 │   ├── image-qr-code.png
